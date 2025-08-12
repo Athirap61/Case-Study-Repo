@@ -1,23 +1,17 @@
-# Core App
+
 streamlit==1.35.0
 
-# LangChain
 
 langchain==0.2.6
 langchain-community
 langchain-experimental
 
-
-# Neo4j driver
 neo4j==5.18.0
 
-# Graph Visualization
 pyvis==0.3.2
 
-# PDF Handling
 pymupdf==1.23.26
 
-# Ensure binary compatibility
 numpy==1.26.4
 
 json-repair
